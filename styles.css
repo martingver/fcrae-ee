@@ -66,12 +66,26 @@ img {
   backdrop-filter: blur(16px);
 }
 
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+}
+
 .brand img {
   width: 154px;
   height: auto;
   aspect-ratio: 11 / 3;
   object-fit: contain;
   filter: none;
+  flex-shrink: 0;
+}
+
+.brand .brand-school-logo {
+  width: 34px;
+  height: 34px;
+  aspect-ratio: 1;
 }
 
 .main-nav {
@@ -3132,4 +3146,10 @@ body[data-team-page="u13-i"] .team-subhero {
     align-items: stretch;
     flex-direction: column;
   }
+}
+
+@media (max-width: 360px) {
+  .brand { gap: 8px; }
+  .brand img { width: 132px; }
+  .brand .brand-school-logo { width: 28px; height: 28px; }
 }
